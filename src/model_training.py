@@ -12,7 +12,7 @@ MODEL_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "model
 
 
 
-df = pd.read_csv(r'C:\Users\Priya Bhaskar\OneDrive\Documents\machine_learning_projects\heart_disease_prediction\data\processed_data.csv')
+df = pd.read_csv(r'..\data\processed_data.csv')
 
 X = df.drop(columns=['TenYearCHD'])
 y = df['TenYearCHD']

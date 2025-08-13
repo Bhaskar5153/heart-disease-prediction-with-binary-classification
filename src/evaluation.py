@@ -10,16 +10,16 @@ from src.model_training import _model_training
 
 # load the model and scaler
 
-with open(r"C:\Users\Priya Bhaskar\OneDrive\Documents\machine_learning_projects\heart_disease_prediction\models\logistic_model.pkl", mode='rb') as f:
+with open(r"..models\logistic_model.pkl", mode='rb') as f:
     logistic_model = pickle.load(f)
 
 print(logistic_model)
 
-with open(r"C:\Users\Priya Bhaskar\OneDrive\Documents\machine_learning_projects\heart_disease_prediction\models\scaler.pkl", mode='rb') as f:
+with open(r"..models\scaler.pkl", mode='rb') as f:
     scaler = pickle.load(f)
 
 
-df = pd.read_csv(r"C:\Users\Priya Bhaskar\OneDrive\Documents\machine_learning_projects\heart_disease_prediction\data\processed_data.csv")
+df = pd.read_csv(r"..\data\processed_data.csv")
 # print(df.head())
 
 predictions, y_test = _model_training()

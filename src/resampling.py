@@ -2,7 +2,7 @@ from imblearn.over_sampling import SMOTE
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-dataframe = pd.read_csv(r"C:\Users\Priya Bhaskar\OneDrive\Documents\machine_learning_projects\heart_disease_prediction\data\processed_data.csv")
+dataframe = pd.read_csv(r"..\data\processed_data.csv")
 
 
 def apply_smote(df, target="TenYearCHD", test_size=0.2, random_state=42):
